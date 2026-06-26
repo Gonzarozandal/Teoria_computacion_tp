@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1782452038 source:c:\users\gonza\desktop\teoria de la computacion\trabajo-practico\trabajos\5\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdbool.h>
+

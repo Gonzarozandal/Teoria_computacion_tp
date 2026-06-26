@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1782428389 source:c:\users\gonza\desktop\teoria de la computacion\trabajo-practico\trabajos\2\main.c
+	<stdio.h>
+	<stdlib.h>
+

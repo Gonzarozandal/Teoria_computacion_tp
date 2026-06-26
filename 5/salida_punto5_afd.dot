@@ -1,0 +1,11 @@
+digraph AFD {
+    rankdir=LR;
+    node [style=filled, fillcolor=white];
+    inicio [shape=point];
+    inicio -> N0;
+    N0 [shape=circle, label="AFD_0"];
+    N1 [shape=doublecircle, label="AFD_1"];
+    N2 [shape=doublecircle, label="AFD_2"];
+    N0 -> N1 [label="a"];
+    N0 -> N2 [label="b"];
+}
